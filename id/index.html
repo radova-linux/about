@@ -54,7 +54,7 @@
       </nav>
     </div>
 
-    <button type="button" id="theme-toggle" class="btn-theme" aria-label="Beralih ke mode gelap" aria-pressed="false" title="Beralih ke mode gelap"><svg class="ic-moon" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><svg class="ic-sun" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="128" r="56"/><line x1="128" y1="36" x2="128" y2="16"/><line x1="128" y1="240" x2="128" y2="220"/><line x1="36" y1="128" x2="16" y2="128"/><line x1="240" y1="128" x2="220" y2="128"/><line x1="63" y1="63" x2="49" y2="49"/><line x1="207" y1="207" x2="193" y2="193"/><line x1="193" y1="63" x2="207" y2="49"/><line x1="49" y1="207" x2="63" y2="193"/></svg></button>
+    <button type="button" id="theme-toggle" class="btn-theme" aria-label="Beralih ke mode gelap" aria-pressed="false" title="Beralih ke mode gelap"><svg class="ic-moon" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216.7 152.6A91.9 91.9 0 0 1 103.4 39.3a92 92 0 1 0 113.3 113.3Z"/></svg><svg class="ic-sun" width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="128" r="56"/><line x1="128" y1="36" x2="128" y2="16"/><line x1="128" y1="240" x2="128" y2="220"/><line x1="36" y1="128" x2="16" y2="128"/><line x1="240" y1="128" x2="220" y2="128"/><line x1="63" y1="63" x2="49" y2="49"/><line x1="207" y1="207" x2="193" y2="193"/><line x1="193" y1="63" x2="207" y2="49"/><line x1="49" y1="207" x2="63" y2="193"/></svg><span class="visually-hidden">Beralih ke mode gelap</span></button>
 
     <button
       type="button"
@@ -66,7 +66,7 @@
       <span></span>
       <span></span>
       <span></span>
-    </button>
+    <span class="visually-hidden">Buka menu navigasi</span></button>
     <div class="lang-menu">
       <button type="button" id="lang-toggle" class="btn-lang" aria-label="ID: pilih bahasa" aria-expanded="false" aria-controls="lang-list"><span>ID</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></button>
       <ul id="lang-list" class="lang-list" hidden>
@@ -186,10 +186,10 @@
         <div class="team-nav">
           <button type="button" class="team-prev" aria-controls="team-track" aria-label="Tim sebelumnya" aria-disabled="true">
             <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M216 128H40M112 56l-72 72 72 72"/></svg>
-          </button>
+          <span class="visually-hidden">Tim sebelumnya</span></button>
           <button type="button" class="team-next" aria-controls="team-track" aria-label="Tim berikutnya">
             <svg width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 128h176M144 56l72 72-72 72"/></svg>
-          </button>
+          <span class="visually-hidden">Tim berikutnya</span></button>
         </div>
         </div>
       </div>
